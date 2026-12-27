@@ -1,0 +1,67 @@
+{
+  "login": "yusrilprayoga-code",
+  "name": "Yusril Prayoga",
+  "highlight": "Prayoga",
+  "lines": ["Frontend developer", "React and Next.js enthusiast", "Building modern web apps", "Open source learner"],
+  "links": [
+    { "file": "portfolio", "label": "Portfolio", "icon": "arrow", "main": true },
+    { "file": "linkedin", "label": "LinkedIn", "icon": "linkedin" },
+    { "file": "instagram", "label": "Instagram", "icon": "instagram" },
+    { "file": "discord", "label": "Discord", "icon": "discord" }
+  ],
+  "stack": [
+    {
+      "file": "stack-1",
+      "title": "Web and mobile",
+      "tools": [
+        ["JavaScript", "javascript"],
+        ["TypeScript", "typescript"],
+        ["React", "react"],
+        ["Next.js", "nextdotjs"],
+        ["Vue.js", "vuedotjs"],
+        ["Tailwind", "tailwindcss"],
+        ["Bootstrap", "bootstrap"],
+        ["Flutter", "flutter"],
+        ["Dart", "dart"]
+      ]
+    },
+    {
+      "file": "stack-2",
+      "title": "Backend, data and tools",
+      "tools": [
+        ["Node.js", "nodedotjs"],
+        ["Express", "express"],
+        ["PHP", "php"],
+        ["Laravel", "laravel"],
+        ["Python", "python"],
+        ["MySQL", "mysql"],
+        ["MongoDB", "mongodb"],
+        ["Firebase", "firebase"],
+        ["Supabase", "supabase"],
+        ["Docker", "docker"]
+      ]
+    }
+  ],
+  "scouting": {
+    "source": "GitFut, July 2026",
+    "rating": 80,
+    "position": "RW",
+    "attributes": [["Skill moves", 5], ["Weak foot", 3], ["Work rate", "High / Low"], ["Style", "Explosive"]],
+    "playstyles": ["Prolific", "Rapid Fire", "Workhorse", "Polyglot"],
+    "metrics": [
+      ["Commits", "1.1k", 86],
+      ["Stars earned", "73", 35],
+      ["Top repo reach", "4 stars", 13],
+      ["Pull requests", "5", 23],
+      ["Followers", "27", 29],
+      ["Languages", "8", 78],
+      ["Issues", "1", 9],
+      ["Contributions", "2.3k", 71]
+    ],
+    "distribution": [["0.34%", "of GitHub"], ["2.3%", "of active devs"]]
+  },
+  "song": {
+    "title": "HOT",
+    "artist": "LE SSERAFIM"
+  }
+}
